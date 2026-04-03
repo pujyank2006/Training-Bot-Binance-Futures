@@ -1,0 +1,28 @@
+2026-04-03 22:26:23,472 | INFO | orders | Placing MARKET order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-04-03 22:26:23,476 | DEBUG | client | Sending order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1775235383473, 'signature': '40bf476c9c7cb943cacb4a063a925178a1c9b2b590d38ba925a742341b129546'}
+2026-04-03 22:26:24,181 | ERROR | client | HTTP error: {"code":-1021,"msg":"Timestamp for this request is outside of the recvWindow."}
+2026-04-03 22:26:24,182 | ERROR | cli | Order failed: 400 Client Error: Bad Request for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.01&timestamp=1775235383473&signature=40bf476c9c7cb943cacb4a063a925178a1c9b2b590d38ba925a742341b129546
+2026-04-03 22:26:54,946 | INFO | orders | Placing MARKET order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-04-03 22:26:54,947 | DEBUG | client | Sending order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1775235414947, 'signature': '06704090868f4f8f590c2fe364ff35f3152398b9176074b6eea4aa60a0ee84ad'}
+2026-04-03 22:26:56,134 | ERROR | client | HTTP error: {"code":-1021,"msg":"Timestamp for this request is outside of the recvWindow."}
+2026-04-03 22:26:56,135 | ERROR | cli | Order failed: 400 Client Error: Bad Request for url: https://demo-fapi.binance.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.01&timestamp=1775235414947&signature=06704090868f4f8f590c2fe364ff35f3152398b9176074b6eea4aa60a0ee84ad
+2026-04-03 22:29:46,393 | INFO | orders | Placing MARKET order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-04-03 22:29:46,395 | ERROR | cli | Order failed: name 'get_server_time' is not defined
+2026-04-03 22:30:38,903 | INFO | orders | Placing MARKET order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-04-03 22:30:38,904 | ERROR | cli | Order failed: name 'get_server_time' is not defined
+2026-04-03 22:31:22,387 | INFO | orders | Placing MARKET order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-04-03 22:31:22,388 | ERROR | cli | Order failed: name 'get_server_time' is not defined
+2026-04-03 22:32:13,767 | INFO | orders | Placing MARKET order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-04-03 22:32:13,768 | ERROR | cli | Order failed: name 'get_server_time' is not defined
+2026-04-03 22:32:59,558 | INFO | orders | Placing MARKET order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-04-03 22:32:59,559 | ERROR | cli | Order failed: name 'get_server_time' is not defined
+2026-04-03 22:33:32,472 | INFO | orders | Placing MARKET order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-04-03 22:33:32,499 | ERROR | cli | Order failed: name 'get_server_time' is not defined
+2026-04-03 22:34:54,282 | INFO | orders | Placing MARKET order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-04-03 22:34:54,284 | DEBUG | client | Sending order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1775235894282, 'recvWindow': 10000, 'signature': 'f187e1b1d322650f4c6679fb47432ceb1df94b25411b52bd9895176cdf99381a'}
+2026-04-03 22:34:55,118 | DEBUG | client | Order response: {'orderId': 13020358168, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': '91ZXMw3PyX0QNxtw0vahEf', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1775235899879}
+2026-04-03 22:34:55,124 | INFO | cli | Order completed successfully.
+2026-04-03 22:35:21,439 | INFO | orders | Placing LIMIT order: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.05, 'price': 3000.0, 'timeInForce': 'GTC'}
+2026-04-03 22:35:21,440 | DEBUG | client | Sending order request: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.05, 'price': 3000.0, 'timeInForce': 'GTC', 'timestamp': 1775235921440, 'recvWindow': 10000, 'signature': '6fe60f2e74ee848d718bc3d4bac913b19c77eb6655d70e93ac8361782b4f9bb5'}
+2026-04-03 22:35:22,238 | DEBUG | client | Order response: {'orderId': 8631077644, 'symbol': 'ETHUSDT', 'status': 'NEW', 'clientOrderId': 'eGKyCUAuw4Fn2yrXaVEb2a', 'price': '3000.00', 'avgPrice': '0.00', 'origQty': '0.050', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1775235927007}
+2026-04-03 22:35:22,244 | INFO | cli | Order completed successfully.

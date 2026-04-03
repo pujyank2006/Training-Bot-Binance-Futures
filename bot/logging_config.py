@@ -1,7 +1,7 @@
 import logging
 import os
 
-def setup_logging(name: str) -> logging.Logger:
+def setup_logger(name: str) -> logging.Logger:
     logger = logging.getLogger(name)
     logger.setLevel(logging.DEBUG)
 
